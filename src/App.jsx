@@ -3,8 +3,8 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
 
-import Sidebar from "./components/sidebar/sidebar.jsx";
-import CrackersPage from "./pages/CrackersPage/CrackersPage.jsx";
+import Sidebar from "./components/Sidebar/sidebar.jsx";
+import CrackersPage from "./pages/CrackersPage/crackersPage.jsx";
 import CustomersPage from "./pages/CustomerPage/CustomersPage.jsx";
 export default function App() {
   const [activePage, setActivePage] = useState("crackers");
